@@ -3,7 +3,7 @@
 
 package:
   name: r-diptest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3babf6964be9865a3d872c95c8c8ed49953240e7db5717718893a110d3ebcb3f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
